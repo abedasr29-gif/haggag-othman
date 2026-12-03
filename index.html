@@ -20,7 +20,7 @@ a{color:inherit;text-decoration:none}
 
 nav{position:sticky;top:0;z-index:20;background:rgba(7,8,11,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.06)}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;height:70px;gap:14px}
-nav .brand img{height:34px;display:block}
+nav .brand img{height:24px;display:block}
 nav ul{list-style:none;display:flex;gap:30px;font-size:15px;color:#cfcabf}
 nav ul a:hover{color:var(--gold2)}
 nav .end{display:flex;gap:10px;align-items:center}
@@ -38,8 +38,9 @@ nav .btn{padding:10px 16px;font-size:14px}
 .hero{position:relative;overflow:hidden;text-align:center;padding:90px 0 150px;background:radial-gradient(ellipse at 50% -20%,#1d2534 0%,var(--bg) 62%)}
 .hero::before{content:"";position:absolute;left:-25%;right:-25%;top:88%;height:700px;border-radius:50%;background:radial-gradient(ellipse at 50% 0%,#1a202c 0%,#0b0d12 60%);box-shadow:0 -1px 0 rgba(169,205,240,.4),0 -20px 70px rgba(169,205,240,.1)}
 .hero>*{position:relative}
-.hero .logo{width:min(300px,62vw);display:block;margin:0 auto 26px;filter:drop-shadow(0 6px 24px rgba(201,164,106,.25))}
-.hero h1{font-family:Cinzel,serif;font-weight:500;font-size:clamp(30px,5.4vw,60px);letter-spacing:.2em;direction:ltr;color:#f1e8d7}
+.hero .logo{width:min(150px,34vw);display:block;margin:0 auto 22px;filter:drop-shadow(0 6px 24px rgba(201,164,106,.25))}
+.hero h1{font-family:Cinzel,serif;font-weight:600;font-size:clamp(44px,8vw,96px);line-height:1.08;letter-spacing:.14em;direction:ltr;color:#f4ead6;text-shadow:0 4px 30px rgba(201,164,106,.18)}
+.hero h1 span{white-space:nowrap}
 .role{display:flex;align-items:center;gap:16px;justify-content:center;margin-top:14px;direction:ltr}
 .role::before,.role::after{content:"";height:1px;width:clamp(30px,8vw,90px);background:var(--gold)}
 .role span{font-family:Cinzel,serif;font-size:clamp(11px,1.5vw,15px);letter-spacing:.34em;color:var(--gold)}
@@ -92,12 +93,13 @@ a.row:hover .val{color:var(--gold2)}
 
 
 footer{border-top:1px solid rgba(255,255,255,.06);padding:34px 0;text-align:center;color:var(--muted);font-size:14px;position:relative;overflow:hidden}
-footer img{height:30px;margin:0 auto 12px;display:block;opacity:.9}
+footer img{height:22px;margin:0 auto 12px;display:block;opacity:.9}
 footer .en{font-size:11px;letter-spacing:.12em;margin-top:4px}
 .swoosh{position:absolute;right:0;bottom:0;width:220px;height:100px;pointer-events:none}
 
 @media (max-width:980px){.svc{grid-template-columns:repeat(2,1fr)}.svc article:last-child{grid-column:1/-1}.contact{grid-template-columns:1fr}}
 @media (max-width:720px){
+  .hero h1{font-size:clamp(40px,13vw,60px);letter-spacing:.1em}
   nav ul{display:none}
   nav .save-top span{display:none}
   nav .btn{padding:10px 12px}
@@ -133,7 +135,7 @@ footer .en{font-size:11px;letter-spacing:.12em;margin-top:4px}
 <header class="hero" id="top">
   <div class="wrap">
     <img class="logo" src="logo.png" alt="KON">
-    <h1>HAGGAG OTHMAN</h1>
+    <h1><span>HAGGAG</span> <span>OTHMAN</span></h1>
     <div class="role"><span>EXECUTIVE DIRECTOR</span></div>
     <div class="ar-role">المدير التنفيذي</div>
     <div class="org" data-i="org">مكتب خالد عمير النعيمي للمحاسبة والتدقيق</div>
